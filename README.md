@@ -1,0 +1,17 @@
+"#Belajar-Web2"
+
+Proyek ini berisi portofolio sederhana menggunakan HTML,CSS, dan Javascript.
+
+##fitur
+-Tampilan dasar menggunakan HTML
+-styling menggunakan CSS
+-Interaktivitas dasar menggunakan JavaScript
+
+##Struktur File
+-'index.html'-Struktur halaman
+-'style.css'-Desain tampilan (CSS)
+-'script.js'-Interaktivitas (JavaScript)
+
+##Cara menjalangkan
+1.Download atau clone repository ini
+2.Buka file 'index.html' di browser
