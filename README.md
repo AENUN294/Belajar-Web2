@@ -1,4 +1,4 @@
-"#Belajar-Web2"
+"#Belajar-Web2" - Aenum Nisya
 
 Proyek ini berisi portofolio sederhana menggunakan HTML,CSS, dan Javascript.
 
